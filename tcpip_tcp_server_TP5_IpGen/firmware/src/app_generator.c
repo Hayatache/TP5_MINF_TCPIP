@@ -179,9 +179,9 @@ void APP_GENERATOR_Tasks ( void )
             lcd_gotoxy(1,1);
             printf_lcd("TP5 gen ip 2026");
             lcd_gotoxy(1,2);
-            printf_lcd("Hayatache");
+            printf_lcd("Schafroth");
             lcd_gotoxy(1,3);
-            printf_lcd("");
+            printf_lcd("Mlynek");
             RemoteParamGen = LocalParamGen;
             app_generatorData.state = APP_GENERATOR_STATE_WAIT;
             break;
@@ -212,7 +212,7 @@ void APP_GENERATOR_Tasks ( void )
                     //etatIP = true;
                     wait_time = 0;
 
-                    // Forcer le réaffichage du menu
+                    // Forcer le rÃ©affichage du menu
                     changementEtat = true;
                 }
             }
